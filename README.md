@@ -45,8 +45,6 @@ Kickstart is selected explicitly with `kickstart_rom_file=`, and the A500 hardwa
 
 ## Notes
 
-- **Read-only.** The physical drive is mounted read-only — great for loading/booting, but
-  games that save back to disk won't write.
 - **Power.** I used a **Raspberry Pi 5 power supply** for the drive — give it proper, stable
   power, don't starve it off the Greaseweazle alone.
 - **Pin-34 / drive-select cable.** Mind whether your drive is seen as **A** or **B** — the
