@@ -9,7 +9,7 @@ a real drive boots like it would on an actual Amiga.
 
 ## What you need
 
-- A **Greaseweazle or DrawBrige ** interface (tested with Greaseweazle V4.1)
+- A Greaseweazle or DrawBrige interface (tested with Greaseweazle V4.1)
 - A **real 3.5" floppy drive** + the right ribbon/power
 - **Correctly written Amiga floppies** (bootable)
 - A FAT32 USB stick for THEA1200
