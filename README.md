@@ -49,7 +49,7 @@ Kickstart is selected explicitly with `kickstart_rom_file=`, and the A500 hardwa
   power, don't starve it off the Greaseweazle alone.
 - **Pin-34 / drive-select cable.** Mind whether your drive is seen as **A** or **B** — the
   cable (pin 34 / the twist) decides this, and it matters.
-- Runs on **amiberry 5.8.10** inside THEA1200.
+- Runs on **Amiberry-Lite 5.8.10** inside THEA1200.
 
 ## Credits
 
