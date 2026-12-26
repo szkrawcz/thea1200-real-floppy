@@ -3,7 +3,7 @@
 Boot **real physical Amiga floppy disks** on Retro Games' **THEA1200**, straight from the
 machine's menu — no firmware hacking required.
 
-THEA1200 runs **amiberry 5.8.10**, which already includes FloppyBridge. These configs just
+THEA1200 runs **Amiberry-Lite 5.8.10**, which already includes FloppyBridge. These configs just
 switch **DF0** over to a physical drive via a **Greaseweazle** interface, so a real disk in
 a real drive boots like it would on an actual Amiga.
 
